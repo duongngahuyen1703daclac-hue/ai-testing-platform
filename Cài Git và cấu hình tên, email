@@ -1,0 +1,7 @@
+# Kiểm tra Git đã cài
+git --version
+# Tên và email gắn vào mỗi commit
+git config --global user.name "Tên của bạn"
+git config --global user.email "emailcuaban@example.com"
+# Đặt nhánh mặc định là main cho repo tạo mới
+git config --global init.defaultBranch main
