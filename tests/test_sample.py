@@ -18,3 +18,6 @@ def test_login_failed():
     username = "wrong_user"
 
     assert username != "qa_user"
+
+def test_print():
+    print("For check only.......")
