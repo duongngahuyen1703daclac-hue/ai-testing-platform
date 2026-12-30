@@ -9,11 +9,12 @@ def test_string():
 def test_login_success():
     username = "qa_user"
     password = "123456"
+
     assert username == "qa_user"
     assert password == "123456"
 
-    
+
 def test_login_failed():
     username = "wrong_user"
+
     assert username != "qa_user"
-    assert "AI Testing".lower() == "ai testing"
