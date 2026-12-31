@@ -7,3 +7,4 @@ Kho lưu tài liệu học GitHub cho người mới.
 - Sửa README, tạo và upload file
 - Dùng Git trên máy tính
 "# Test update comment" 
+"# Test synchronize event" 
