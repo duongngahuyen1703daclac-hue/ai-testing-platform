@@ -8,3 +8,4 @@ Kho lưu tài liệu học GitHub cho người mới.
 - Dùng Git trên máy tính
 "# Test update comment" 
 "# Test synchronize event" 
+"# Test synchronize event" 
