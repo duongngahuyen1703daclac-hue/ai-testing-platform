@@ -6,3 +6,4 @@ Kho lưu tài liệu học GitHub cho người mới.
 - Tạo tài khoản và repository
 - Sửa README, tạo và upload file
 - Dùng Git trên máy tính
+"# Test update comment" 
