@@ -21,3 +21,4 @@ def test_login_failed():
 
 def test_print():
     print("For check only.......")
+    print("\nTest case 3: Developer push new commit.")
